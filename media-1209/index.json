@@ -1,0 +1,138 @@
+{
+ "pages": [
+  "zh_N0030014_p3",
+  "zh_K0040012_p2",
+  "en_nist_ai_rmf_p6",
+  "flash-ocr-sample"
+ ],
+ "flash_wrong_full_right": [
+  {
+   "page": "zh_A0000002_p1",
+   "crop": "lines/wrong_1.png",
+   "flash": "10立法院提出總統、副總統彈幼案，聲請司法院大法官審理，經憲法法庭判決成立時，被彈刻人應",
+   "full": "10立法院提出總統、副總統彈劾案,聲請司法院大法官審理,經憲法法庭判決成立時,被彈劾人應",
+   "edits": 2,
+   "bbox": [
+    148,
+    1883,
+    1499,
+    1923
+   ]
+  },
+  {
+   "page": "zh_J0170001_p1",
+   "crop": "lines/wrong_2.png",
+   "flash": "八、個別磷商條款:指契約當事人個別磷商而合意之契約條款。",
+   "full": "八、個別磋商條款:指契約當事人個別磋商而合意之契約條款。",
+   "edits": 2,
+   "bbox": [
+    206,
+    1297,
+    1060,
+    1337
+   ]
+  },
+  {
+   "page": "zh_N0030014_p1",
+   "crop": "lines/wrong_3.png",
+   "flash": "一、受w者：指受雇主用從事工作獲致薪資者。",
+   "full": "一、受僱者:指受雇主僱用從事工作獲致薪資者。",
+   "edits": 2,
+   "bbox": [
+    206,
+    1270,
+    877,
+    1310
+   ]
+  },
+  {
+   "page": "zh_N0030014_p1",
+   "crop": "lines/wrong_4.png",
+   "flash": "三、雇主:指(用受,者之人、公私立機構或機關。代表雇主行使管理權之人或代表雇主處理有",
+   "full": "三、雇主:指僱用受僱者之人、公私立機構或機關。代表雇主行使管理權之人或代表雇主處理有",
+   "edits": 2,
+   "bbox": [
+    206,
+    1381,
+    1499,
+    1421
+   ]
+  },
+  {
+   "page": "zh_N0030014_p2",
+   "crop": "lines/wrong_5.png",
+   "flash": "1雇主對受w者之退休、資遣、離職及解w，不得因性別或性傾向而有差別待遇。",
+   "full": "1雇主對受僱者之退休、資遣、離職及解僱,不得因性別或性傾向而有差別待遇。",
+   "edits": 2,
+   "bbox": [
+    148,
+    2053,
+    1274,
+    2093
+   ]
+  }
+ ],
+ "both_right_long": [
+  {
+   "page": "en_nist_csf2_p5",
+   "crop": "lines/right_1.png",
+   "text": "enterprise,including those that are financial ,privacy , supply chain,reputational , technological ,",
+   "chars": 89,
+   "bbox": [
+    195,
+    611,
+    1489,
+    652
+   ]
+  },
+  {
+   "page": "en_nist_sp800_207_p11",
+   "crop": "lines/right_2.png",
+   "text": "were limited by the technical capabilities of information systems. Security policies were largely",
+   "chars": 85,
+   "bbox": [
+    195,
+    1146,
+    1503,
+    1188
+   ]
+  },
+  {
+   "page": "zh_A0000002_p1",
+   "crop": "lines/right_3.png",
+   "text": "5總統於立法院通過對行政院院長之不信任案後十日內，經諮詢立法院院長後，得宣告解散立法院。",
+   "chars": 44,
+   "bbox": [
+    146,
+    1383,
+    1528,
+    1422
+   ]
+  },
+  {
+   "page": "zh_B0000001_p2",
+   "crop": "lines/right_4.png",
+   "text": "3法院對於監護之聲請，認為未達第一項之程度者，得依第十五條之一第一項規定，為輔助之宣告。",
+   "chars": 44,
+   "bbox": [
+    146,
+    1692,
+    1513,
+    1731
+   ]
+  },
+  {
+   "page": "zh_I0050021_p2",
+   "crop": "lines/right_5.png",
+   "text": "2依前項規定蒐集、處理或利用個人資料，準用第八條、第九條規定；其中前項第六款之書面同意，",
+   "chars": 44,
+   "bbox": [
+    145,
+    1940,
+    1527,
+    1980
+   ]
+  }
+ ],
+ "note": "flash = web/flash.int8.onnx via scripts/evaluate.py OnnxReader (4 threads); full = SikaDeer-OCR fix2 read_page_lines text (ctc_only/out/pages_normal.json). 'right' = the normalized line occurs verbatim in the PDF text layer."
+}

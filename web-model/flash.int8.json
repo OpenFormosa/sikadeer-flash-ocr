@@ -1,0 +1,44 @@
+{
+ "file": "flash.int8.onnx",
+ "bytes": 129703287,
+ "sha256": "145af5f643f90cc9e91659a3bc690a1a36e261f9383903a7f976e2ca9f1e0930",
+ "parts": [
+  {
+   "name": "flash.int8.onnx.part-aa",
+   "bytes": 20971520,
+   "sha256": "d10f7085b7d24a1205aecdd3de092a0b6684470db46ea8c5fed14dc3228cf833"
+  },
+  {
+   "name": "flash.int8.onnx.part-ab",
+   "bytes": 20971520,
+   "sha256": "dc70b99feb2c8f3cf19fb0ad5de1443b9a8bf0a8ddd17c891ec1a09b3b657261"
+  },
+  {
+   "name": "flash.int8.onnx.part-ac",
+   "bytes": 20971520,
+   "sha256": "ef2c7a1c1c5da758c417d87fcb59fdad37346e9a7dcd0fbc72b486913121d110"
+  },
+  {
+   "name": "flash.int8.onnx.part-ad",
+   "bytes": 20971520,
+   "sha256": "0de79b06406485c32d8f9dc174715392e490c2f23331fd3a381c1a2f60cf289d"
+  },
+  {
+   "name": "flash.int8.onnx.part-ae",
+   "bytes": 20971520,
+   "sha256": "68266527dd4b3a6c6633130999ff6fca6b15afdc6e76c27c7753a7cf13e0fe72"
+  },
+  {
+   "name": "flash.int8.onnx.part-af",
+   "bytes": 20971520,
+   "sha256": "053ee8e05f476fba81fc8120b6beb596df2f34b392c5c246a7651d699b3e392b"
+  },
+  {
+   "name": "flash.int8.onnx.part-ag",
+   "bytes": 3874167,
+   "sha256": "55339e8f4d88140d38677b320d020bc06dcfe7f275e89e87bc300c64a620d628"
+  }
+ ],
+ "join": "cat flash.int8.onnx.part-* > flash.int8.onnx && shasum -a 256 flash.int8.onnx",
+ "source": "exported from SikaDeer-OCR (b194ae4 release weights) with scripts/export_onnx.py --quantize int8 (code 38121d4; 55f81ee changes no export arithmetic)"
+}

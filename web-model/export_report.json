@@ -1,0 +1,12 @@
+{
+  "flash.onnx": {
+    "MB": 380.2,
+    "max_diff": 0.0005950927734375,
+    "argmax_agreement": 1.0
+  },
+  "flash.int8.onnx": {
+    "MB": 129.7,
+    "max_diff": 3.0264205932617188,
+    "argmax_agreement": 1.0
+  }
+}

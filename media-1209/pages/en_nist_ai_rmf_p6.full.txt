@@ -1,0 +1,56 @@
+NIST AI 100-1
+
+Executive Summary
+
+AI RMF 1.0
+
+Artificial intelligence (AD) technologies have significant potential to transtform society and
+people's lives - from commerce and health to transportation and cybersecurity to the envi-
+ronmentic and our planet. AI technologies can drive inclusive economic growth and support
+scientific advancements that improve the conditions of our world. AI technologies, how-
+ever, also pose risks that can negatively impact individuals, groups, organizations, commun-
+nities, society, the environment, and the planet. Like risks for other types of technology, AI
+risks can emerge in a variety of ways and can be characterized as long- or short-term, high-
+or low-probability, systemic or localized, and high-or low-impact.
+
+r
+
+y
+
+The AI RMF refers to an AI system as an engineered or machine-based system that
+can, for a given set of objectives, generate outputts such as predictions, recommenda-ions,
+tions, or decisions infiuencing real or virtual environments. AI systems are designed
+to operate with varying levels of autonomy (Adapted from: OECD Recommendation
+on AI:2019; ISO/IEC 22989:2022).
+
+A
+
+4
+
+While there are myriad standards and best practices to help organizations mitigate the risks
+of traditional software or information-based systems, the risks posed by AI systems are in
+many ways unique ( See Appendix B ). AI systems , for example , may be trained on data that
+can change over time, sometimes significantly and unexpectedly, affecting system function-
+ality and trusthworthiness in ways that are hard to understand. AI systems and the contexts
+in which they are deployed are frequently complex , making it difficult to detect and respond
+to failures when they occur. AI systems are inherently socio-technical in nature, meaning
+they are influenced by societal dynamics and human behavior. AI risks - and benefits -
+can emerge from the interplay of technical aspects combined with societal factors related
+to how a system is used, its interaonnections with other AI systems, who operates it, and the
+social context in which it is deployed.
+
+These risks make AI a uniquevocally challenging technology to deploy and utilize both for orga-
+nizations and within society. Without proper controls, AI systems can ampliaty, perpeturate,
+or exacerbate insequitable or undesirabled outcomes for individuals and communities. With
+proper controls, AI systems can mitigate and manage inequitable outcomes.
+
+AI risk management is a key component of responsible development and use of AI sys-
+tems. Responsible AI practices can help align the decisions about AI system design, de-
+development, and uses with intended aim and values. Core concepts in responsible AI em-
+phaseize human centricityess, social responsibility, and sustainability. AI risk management can
+drive responsible uses and practices by prompting organizations and their internal teams
+who design , develop , and deploy AI to think more critically about context and potential
+or unexpected negative and positive impacts. Understanding and managing the risks of AI
+systems will helip to enhance trustworthiness, and in turn, cullectivate public trust.
+
+Page 1
