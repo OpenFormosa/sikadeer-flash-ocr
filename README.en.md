@@ -62,7 +62,7 @@ Most extra errors on the regulations are rare characters (for example 僱 is oft
 
 ## Quantization and the web page
 
-`scripts/export_onnx.py` exports ONNX, optionally int8 or int4. int8 (130 MB) scores 0.33 / 6.37, the same as fp32. Only matrix multiplications are quantized; convolutions stay fp32 (onnxruntime-web has no ConvInteger). The browser version is in [web/](web/); [web/segment.js](web/segment.js) is a line-by-line port of [segment.py](src/sikadeer_flash/segment.py) without OpenCV, and a test checks that both cut exactly the same blocks and lines.
+`scripts/export_onnx.py` exports ONNX, optionally int8 or int4. int8 (130 MB) scores 0.33 / 6.37, within 0.01 points of fp32. Only matrix multiplications are quantized; convolutions stay fp32 (onnxruntime-web has no ConvInteger). The browser version is in [web/](web/); [web/segment.js](web/segment.js) is a line-by-line port of [segment.py](src/sikadeer_flash/segment.py) without OpenCV, and a test checks that both cut exactly the same blocks and lines.
 
 ## Fine-tuning
 
