@@ -1,0 +1,14 @@
+SikaDeer-Flash-OCR
+Copyright 2026 OpenFormosa contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+The code, documentation and model weights are covered by that license.
+
+The weights are the vision encoder and CTC head of SikaDeer-OCR by OpenFormosa
+(Apache License 2.0), unchanged.
+
+Runtime dependencies (PyTorch, Safetensors, OpenCV, NumPy, and optionally ONNX,
+ONNX Runtime and onnxruntime-web) are installed or loaded separately and keep
+their own licenses.
+
+The test pages in tests/data/ and the sample image of the web page are synthetic.
