@@ -2,7 +2,9 @@
  "file": "flash.int8.onnx",
  "bytes": 129703287,
  "sha256": "145af5f643f90cc9e91659a3bc690a1a36e261f9383903a7f976e2ca9f1e0930",
- "parts": [
+ "join": "cat flash.int8.onnx.part-* > flash.int8.onnx && shasum -a 256 flash.int8.onnx",
+ "source": "exported from SikaDeer-OCR (b194ae4 release weights) with scripts/export_onnx.py --quantize int8 (code 38121d4; 55f81ee changes no export arithmetic)",
+ "part_files": [
   {
    "name": "flash.int8.onnx.part-aa",
    "bytes": 20971520,
@@ -39,6 +41,14 @@
    "sha256": "55339e8f4d88140d38677b320d020bc06dcfe7f275e89e87bc300c64a620d628"
   }
  ],
- "join": "cat flash.int8.onnx.part-* > flash.int8.onnx && shasum -a 256 flash.int8.onnx",
- "source": "exported from SikaDeer-OCR (b194ae4 release weights) with scripts/export_onnx.py --quantize int8 (code 38121d4; 55f81ee changes no export arithmetic)"
+ "parts": [
+  "/assets/models/flash-ocr/flash.int8.onnx.part-aa",
+  "/assets/models/flash-ocr/flash.int8.onnx.part-ab",
+  "/assets/models/flash-ocr/flash.int8.onnx.part-ac",
+  "/assets/models/flash-ocr/flash.int8.onnx.part-ad",
+  "/assets/models/flash-ocr/flash.int8.onnx.part-ae",
+  "/assets/models/flash-ocr/flash.int8.onnx.part-af",
+  "/assets/models/flash-ocr/flash.int8.onnx.part-ag"
+ ],
+ "note": "'parts' is what web/index.html (and openformosa.com/try/flash-ocr) fetches, in order; the paths assume the files are served from /assets/models/flash-ocr/. Elsewhere, rewrite them or open index.html?model=<this json>."
 }
